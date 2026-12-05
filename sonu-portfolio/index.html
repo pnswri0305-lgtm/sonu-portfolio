@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sonu - Web Developer portfolio. Explore projects, skills and contact details.">
+  <title>Sonu | Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">sonu<span>.</span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a class="nav-contact" href="#contact">Contact <span>↗</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR OPPORTUNITIES</p>
+        <p class="intro">Hello, I'm</p>
+        <h1>Sonu<span>.</span></h1>
+        <h2>Web Developer<span class="accent"> &amp; </span><br>Creative Problem Solver.</h2>
+        <p class="hero-text">I build clean, responsive and user-friendly websites. I enjoy turning ideas into practical digital experiences and learning something new with every project.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button button-secondary" href="#contact">Let's connect</a>
+        </div>
+        <div class="hero-meta"><span>HTML · CSS · JavaScript · React · Python</span><span class="scroll-note">SCROLL TO EXPLORE ↓</span></div>
+      </div>
+      <div class="hero-art" aria-label="Decorative code illustration">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="code-card">
+          <div class="code-top"><span></span><span></span><span></span><small>sonu.js</small></div>
+          <div class="code-lines">
+            <p><i>01</i> <b>const</b> developer = {</p>
+            <p><i>02</i> &nbsp; name: <em>'Sonu'</em>,</p>
+            <p><i>03</i> &nbsp; role: <em>'Web Developer'</em>,</p>
+            <p><i>04</i> &nbsp; skills: [</p>
+            <p><i>05</i> &nbsp;&nbsp; <em>'HTML'</em>, <em>'CSS'</em>,</p>
+            <p><i>06</i> &nbsp;&nbsp; <em>'JavaScript'</em>, <em>'React'</em>,</p>
+            <p><i>07</i> &nbsp;&nbsp; <em>'Python'</em></p>
+            <p><i>08</i> &nbsp; ],</p>
+            <p><i>09</i> &nbsp; passion: <strong>true</strong></p>
+            <p><i>10</i> };</p>
+            <p><i>11</i> <b>console</b>.log(developer);<span class="cursor"></span></p>
+          </div>
+        </div>
+        <div class="floating-tag tag-top">✳ &nbsp; BUILD • LEARN • CREATE</div>
+        <div class="floating-tag tag-bottom"><span>✦</span> Turning ideas into reality</div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / ABOUT ME</p><h2>A little about <span>me.</span></h2></div>
+      <div class="about-grid">
+        <div class="about-mark">S<span>.</span></div>
+        <div class="about-copy">
+          <h3>Curious mind. Creative builder.</h3>
+          <p>I'm Sonu, a student and aspiring web developer interested in creating useful and engaging web experiences. I enjoy learning how websites work, solving coding challenges and building projects that help people.</p>
+          <p>I'm currently growing my skills in frontend development and Python, and I'm always ready to take on a new learning challenge.</p>
+          <a class="text-link" href="#contact">Have a project in mind? Let's talk ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading"><p class="eyebrow">02 / WHAT I WORK WITH</p><h2>My <span>skills.</span></h2></div>
+      <div class="skills-grid">
+        <article class="skill-card"><div class="skill-icon">⌘</div><h3>HTML</h3><p>Building clear, accessible page structures.</p></article>
+        <article class="skill-card"><div class="skill-icon">✳</div><h3>CSS</h3><p>Creating responsive layouts and visual styles.</p></article>
+        <article class="skill-card"><div class="skill-icon">JS</div><h3>JavaScript</h3><p>Adding interaction and dynamic behaviour.</p></article>
+        <article class="skill-card"><div class="skill-icon">⚛</div><h3>React</h3><p>Learning component-based user interfaces.</p></article>
+        <article class="skill-card"><div class="skill-icon">Py</div><h3>Python</h3><p>Practising programming and problem-solving.</p></article>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading"><p class="eyebrow">03 / SELECTED WORK</p><h2>Things I've <span>built.</span></h2><p class="section-subtitle">A few projects from my learning journey. Replace the demo links with your real project links when they're ready.</p></div>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-visual visual-lifelink"><span class="visual-label">01 / WEB PLATFORM</span><div class="mini-logo">Life<span>Link</span></div><div class="mini-panel"><b>Find help. Give hope.</b><div class="mini-pills"><i>Donors</i><i>Requests</i><i>Hospitals</i></div></div></div>
+          <div class="project-info"><div><h3>LifeLink</h3><p>A concept platform connecting blood and organ donors with people who need support.</p></div><span class="project-arrow">↗</span></div>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual visual-notify"><span class="visual-label">02 / CAMPUS TOOL</span><div class="notify-window"><div class="notify-top">Campus<span>Notify</span></div><b>What's happening?</b><div class="notice-line"></div><div class="notice-line short"></div><div class="notice-chip">New announcement</div></div></div>
+          <div class="project-info"><div><h3>NotifyHub</h3><p>A campus notification concept for sharing announcements and important updates.</p></div><span class="project-arrow">↗</span></div>
+          <div class="tags"><span>JavaScript</span><span>Web Design</span><span>UI</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual visual-portfolio"><span class="visual-label">03 / PERSONAL WEBSITE</span><div class="portfolio-preview"><small>HELLO, I'M SONU</small><b>Designing<br>the web<span>.</span></b><div class="preview-button">VIEW WORK ↗</div></div></div>
+          <div class="project-info"><div><h3>Portfolio Website</h3><p>A responsive personal website to showcase skills, projects and contact details.</p></div><span class="project-arrow">↗</span></div>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>Responsive</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section section" id="contact">
+      <div class="container contact-grid">
+        <div><p class="eyebrow">04 / GET IN TOUCH</p><h2>Have an idea?<br><span>Let's build it.</span></h2><p class="contact-text">I'm open to learning opportunities, collaborations and beginner-friendly projects. Send me a message!</p></div>
+        <div class="contact-card">
+          <p class="contact-label">START A CONVERSATION</p>
+          <a class="contact-email" id="email-link" href="mailto:your-email@example.com">your-email@example.com <span>↗</span></a>
+          <p class="contact-hint">Replace this placeholder with your email address.</p>
+          <div class="social-links">
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          </div>
+          <form id="contact-form">
+            <label for="sender-name">Your name</label><input id="sender-name" name="name" placeholder="Enter your name" required>
+            <label for="sender-email">Your email</label><input id="sender-email" name="email" type="email" placeholder="you@example.com" required>
+            <label for="message">Message</label><textarea id="message" name="message" rows="4" placeholder="Tell me about your idea..." required></textarea>
+            <button class="button button-primary form-button" type="submit">Prepare email <span>↗</span></button>
+            <p class="form-note" id="form-note" aria-live="polite">This opens your email app; it does not send or store messages on this website.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container"><a class="logo" href="#home">sonu<span>.</span></a><p>Designed & built by Sonu · <span id="year"></span></p><a href="#home">BACK TO TOP ↑</a></footer>
+</body>
+</html>
